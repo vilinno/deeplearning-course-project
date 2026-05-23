@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+data/
+downloads/
+checkpoints/
+runs/
+
+.venv/
+venv/
